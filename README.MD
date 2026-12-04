@@ -1,5 +1,7 @@
 # 🔍 상권 분석 창업 입지서비스 : COMMIT 
-![project img banner](src/assets/COMMIT-logo-white.svg)
+<p align="center">
+  <img src="frontend/src/assets/COMMIT-logo-white.svg" alt="project img banner" width="500">
+</p>
 
 ## 프로젝트 개요
 - **프로젝트명**: 상권분석 창업 입지서비스
@@ -11,7 +13,7 @@
 
 ## 데모
  `https://2026-2-capstone-designt2.vercel.app`
- - 배포된 데모는 목데이터로 동작합니다. ※FastAPI를 통한 백엔드 연동 후 배포는 이어서 준비 중입니다.
+ - 배포된 데모는 목데이터로 동작합니다.  
    
   
    
@@ -55,11 +57,19 @@
 --- 
 
 ## 실행 방법
+
+### Frontend
 ```
-npm install 
-npm run dev #로컬 개발서버
-npm build #배포용 빌드 dist/
-npm preview #빌드 결과 미리보기
+cd frontend
+npm install
+npm run dev
+```
+### Backend
+```
+cd backend
+python -m venv venv #가상환경 설치
+python -m pip install -r requirements.txt #라이브러리 설치
+python -m uvicorn main:app --reload #API 서버 실행
 ```
 
 
